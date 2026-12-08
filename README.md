@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **本仓库已合并归档。** 后续维护与更新已统一迁移至总仓库：[ai-research-guides / skills/write-research-commentary](https://github.com/richard63985-stack/ai-research-guides/tree/main/skills/write-research-commentary)
+
 # 个人研究段子写作技能
 
 面向按行业组开展研究的研究员。首次明确研究方向、学习历史成稿，形成个人技能；以后每次写作确认重点与逻辑，定稿后积累经用户确认的写作经验。
